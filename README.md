@@ -1,6 +1,6 @@
-# PromptMII: Meta-Learning Instruction Induction for LLMs
+# Prompt-MII: Meta-Learning Instruction Induction for LLMs
 
-**PromptMII** automatically generates task-specific instructions for classification tasks, achieving many-shot in-context learning (ICL) performance while using 3-13× fewer tokens.
+**Prompt-MII** automatically generates task-specific instructions for classification tasks, achieving many-shot in-context learning (ICL) performance while using 3-13× fewer tokens.
 
 [![Paper](https://img.shields.io/badge/Paper-ArXiv-blue)](https://arxiv.org/abs/2510.16932)
 [![Dataset](https://img.shields.io/badge/🤗%20Dataset-PromptMII-yellow)](https://huggingface.co/datasets/milli19/promptmii-dataset)
